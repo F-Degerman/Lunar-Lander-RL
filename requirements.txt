@@ -1,0 +1,11 @@
+# Reinforcement Learning Environment
+gymnasium[box2d]==1.4.0
+
+# Deep Learning
+torch==2.15.0
+
+# Numerical Computing
+numpy==2.5.5
+
+# Data Visualization
+matplotlib==3.11.2
